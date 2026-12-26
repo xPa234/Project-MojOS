@@ -2,7 +2,7 @@
 Creating modern os under the name "Project MojOS"
 
 
-**HOW TO INSTALL?**
+# HOW TO INSTALL?
 
 
 
@@ -23,4 +23,5 @@ Creating modern os under the name "Project MojOS"
 
 
 
-# Will be published soon
+# RELEASE
+Will be published soon
