@@ -11,14 +11,11 @@ Creating modern os under the name "Project MojOS"
 
 
 
-
 2.Create VM (Ubuntu)
 
 
 
-
 3.Mount mojos.iso
-
 
 
 
